@@ -40,7 +40,7 @@ Because SIPLOG does not create user accounts or keep a SIPLOG server copy of the
 
 ## 8. Your choices and privacy requests
 
-You may deny or revoke camera, photo, Apple Health, and notification permissions in iOS Settings. You may use the core journal without creating an account or granting optional permissions. For privacy questions or requests, contact the developer through the public repository support page: <https://github.com/buersake-sys/Drinksiplog/issues>. Please do not post health information or other sensitive personal data in a public issue.
+You may deny or revoke camera, photo, Apple Health, and notification permissions in iOS Settings. You may use the core journal without creating an account or granting optional permissions. For privacy questions or requests, contact the developer through the public repository support page: <https://github.com/buersake-sys/siplog-privacy-policy/issues>. Please do not post health information or other sensitive personal data in a public issue.
 
 ## 9. Safety boundary
 
