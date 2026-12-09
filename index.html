@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIPLOG Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f7f3ed; --card:#fffdf9; --ink:#251d18; --muted:#76695e; --accent:#a85a28; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { width:min(900px,100%); margin:0 auto; padding:32px 20px 72px; }
+    article { background:var(--card); border-radius:24px; padding:32px clamp(20px,5vw,56px); box-shadow:0 12px 40px #4d32151c; }
+    h1,h2 { line-height:1.25; }
+    h1 { margin:0 0 8px; font-size:clamp(28px,5vw,42px); }
+    h2 { margin:32px 0 10px; color:var(--accent); font-size:22px; }
+    .date,.note { color:var(--muted); }
+    .notice { padding:14px 16px; border-radius:14px; background:#a85a2812; }
+    nav { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px; }
+    nav a { color:var(--accent); text-decoration:none; padding:7px 12px; border-radius:999px; background:#a85a2812; }
+    a { color:var(--accent); }
+    ul { padding-left:22px; }
+    footer { margin-top:28px; color:var(--muted); font-size:14px; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#171310; --card:#241c18; --ink:#f8efe6; --muted:#c3b2a3; --accent:#f1a15d; } article { box-shadow:none; } }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Languages">
+    <a href="#english">English</a><a href="#zh-hans">简体中文</a><a href="#zh-hant">繁體中文</a><a href="#ja">日本語</a><a href="#ko">한국어</a><a href="#fr">Français</a>
+  </nav>
+  <article id="english">
+    <h1>SIPLOG Privacy Policy</h1>
+    <p class="date"><strong>Effective date:</strong> 2026-12-09</p>
+    <p>SIPLOG (also shown as 小酌日记, 晩酌ノート, 한잔 일기, SipNote, or Carnet de Gorgées depending on the selected language) is a personal drink journal. It does not provide medical diagnosis, treatment, blood-alcohol measurement, or driving advice.</p>
+    <p class="notice"><strong>Local-first:</strong> No account is required. This release has no advertising SDK, analytics SDK, telemetry endpoint, or third-party account system.</p>
+    <h2>1. Data processed by the app</h2>
+    <p>Drink entries, dates, volumes, alcohol percentages, prices, plans, reviews, saved drinks, photos, language, theme, unit, currency, and reminder settings are stored on the device by default. SIPLOG does not upload this journal to a SIPLOG server.</p>
+    <p>The internal analytics interface is a no-op and discards events. No usage event is sent off the device in this release.</p>
+    <h2>2. Apple Health</h2>
+    <p>Only after you grant permission, SIPLOG reads sleep duration and resting heart rate from Apple Health for an on-device comparison with your journal. SIPLOG does not write to HealthKit, sell Health data, use it for advertising, or share it with analytics providers, data brokers, or other third parties. You can revoke access in iOS Settings. If permission is denied, the core journal remains available.</p>
+    <h2>3. Camera and Photos</h2>
+    <p>The camera and photo library are used only when you explicitly ask SIPLOG to recognize a label or save a Pro bottle photo. Recognition is performed on the device when available. Photos remain on the device and are not automatically uploaded. Access can be revoked in iOS Settings.</p>
+    <h2>4. Network and third-party services</h2>
+    <p>Barcode lookup contacts <a href="https://world.openfoodfacts.org/" rel="noopener">Open Food Facts</a> only after you explicitly scan or search a barcode. The barcode and the request needed to obtain product information are sent to Open Food Facts; its own privacy policy and availability apply. The response is cached locally.</p>
+    <p>Bundled product reference data may include Sakenowa and Global Spirits Inventory data. Their licenses and attribution are included in the app repository and data-source documentation. SIPLOG does not use journal or Health data for advertising or profiling.</p>
+    <h2>5. Purchases and subscriptions</h2>
+    <p>Pro purchases and subscriptions are processed by Apple through the App Store. SIPLOG does not receive full payment-card details. Apple manages billing, renewal, refunds, and restore purchases. SIPLOG receives only the StoreKit entitlement result needed to enable or disable Pro features.</p>
+    <h2>6. Notifications</h2>
+    <p>An optional daily reminder is scheduled by iOS after you enable it. The reminder uses general wording and can be disabled at any time. SIPLOG does not use notifications for advertising.</p>
+    <h2>7. Retention, export, and deletion</h2>
+    <p>Local journal data remains on the device until you edit or delete it, clear the app data, or delete the app. You can export a CSV or full backup from Settings. Exported files are outside SIPLOG's control and must be deleted separately from the Files app or other storage location.</p>
+    <p>Because SIPLOG does not create user accounts or keep a SIPLOG server copy of the journal, there is no server account to delete in this release. If a future release adds account or cloud-sync features, the app will provide an in-app deletion flow and this policy will be updated before that release.</p>
+    <h2>8. Your choices and privacy requests</h2>
+    <p>You may deny or revoke camera, photo, Apple Health, and notification permissions in iOS Settings. You may use the core journal without creating an account or granting optional permissions. For privacy questions or requests, contact the developer through the <a href="https://github.com/buersake-sys/Drinksiplog/issues" rel="noopener">public repository support page</a>. Please do not post health information or other sensitive personal data in a public issue.</p>
+    <h2>9. Safety boundary</h2>
+    <p>SIPLOG records and summarizes user-entered information. It does not measure blood alcohol, determine whether someone can drive, or provide medical advice. Follow local laws and seek professional advice for drinking age, health, medication, and driving questions.</p>
+    <h2>10. Changes to this policy</h2>
+    <p>We may update this policy when the app's data practices change. The effective date at the top will be updated, and material changes will be reflected in the app before the relevant release.</p>
+    <footer>Support: <a href="https://github.com/buersake-sys/Drinksiplog/issues">github.com/buersake-sys/Drinksiplog/issues</a></footer>
+  </article>
+
+  <article id="zh-hans" lang="zh-CN"><h2>简体中文</h2><p>小酌日记是本地优先的饮酒记录工具，不要求注册账号。饮酒记录、设置和照片默认只保存在本机，不上传到 SIPLOG 服务器。本版本没有广告 SDK、分析 SDK、遥测服务器或第三方账号体系；内部分析接口默认丢弃事件，不会把使用事件发送到设备外。Apple 健康仅在授权后读取睡眠时长和静息心率，用于本机对照，不写入、不出售、不用于广告或第三方分析。相机和照片只在你主动识别酒标或保存 Pro 酒柜照片时使用。条码查询仅在你主动执行时访问 Open Food Facts。Pro 购买和订阅由 Apple 处理。你可以在设置中导出或删除本机数据；导出的文件需要在“文件”中单独删除。</p></article>
+  <article id="zh-hant" lang="zh-TW"><h2>繁體中文</h2><p>小酌日記是本機優先的飲酒記錄工具，不要求註冊帳號。飲酒記錄、設定與照片預設只儲存在本機，不會上傳至 SIPLOG 伺服器。本版本沒有廣告 SDK、分析 SDK、遙測伺服器或第三方帳號系統；內部分析介面預設只丟棄事件，不會把使用事件傳出裝置。Apple 健康僅在授權後讀取睡眠時長與靜止心率，用於本機對照，不寫入、不出售、不用於廣告或第三方分析。條碼查詢僅在你主動執行時存取 Open Food Facts。Pro 購買與訂閱由 Apple 處理。</p></article>
+  <article id="ja" lang="ja"><h2>日本語</h2><p>SIPLOGは端末内で飲酒を記録するアプリです。アカウント登録は不要で、飲酒記録、設定、写真は原則として端末内に保存されます。現在のリリースには広告SDK、分析SDK、テレメトリー送信先、第三者アカウント機能はありません。許可を得た場合のみAppleヘルスケアの睡眠時間と安静時心拍数を端末内で比較します。ラベル認識とボトル写真のためのカメラ・写真へのアクセスはユーザーが操作した場合のみ使用します。バーコード検索を明示的に実行した場合はOpen Food Factsへバーコードを送信します。Proの購入・サブスクリプションはAppleが処理します。</p></article>
+  <article id="ko" lang="ko"><h2>한국어</h2><p>SIPLOG는 계정 없이 사용할 수 있는 기기 중심 음주 기록 앱입니다. 음주 기록, 설정 및 사진은 기본적으로 기기에 저장되며 SIPLOG 서버로 업로드되지 않습니다. 현재 버전에는 광고 SDK, 분석 SDK, 텔레메트리 서버 또는 제3자 계정 기능이 없습니다. Apple 건강 데이터는 허용한 경우에만 수면 시간과 안정 시 심박수를 기기 내 비교에 사용합니다. 카메라와 사진은 사용자가 라벨 인식 또는 Pro 병 사진 저장을 요청할 때만 사용합니다. 바코드 검색을 실행하면 Open Food Facts로 바코드가 전송될 수 있습니다. Pro 구매와 구독은 Apple이 처리합니다.</p></article>
+  <article id="fr" lang="fr"><h2>Français</h2><p>SIPLOG est un journal de consommation local qui ne nécessite aucun compte. Les notes, réglages et photos restent sur l’appareil par défaut et ne sont pas envoyés à un serveur SIPLOG. Cette version n’intègre aucun SDK publicitaire ou analytique, aucun serveur de télémétrie et aucun compte tiers. Apple Santé est lu uniquement avec votre autorisation pour des comparaisons locales. La caméra et les photos ne sont utilisées qu’à votre demande. Une recherche de code-barres explicite peut transmettre le code à Open Food Facts. Les achats et abonnements Pro sont traités par Apple.</p></article>
+</main>
+</body>
+</html>
